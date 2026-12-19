@@ -54,7 +54,7 @@ parent: ISO
 
 ### iso-download.txt
 
-先產生一個檔案「iso-download.txt」，內容如下
+先產生一個檔案「`iso-download.txt`」，內容如下
 
 ```
 https://mirrors.kernel.org/linuxmint/stable/27/linuxmint-27-cinnamon-64bit.iso
