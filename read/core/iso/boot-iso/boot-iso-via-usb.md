@@ -21,15 +21,15 @@ grand_parent: ISO
 
 先參考「[Download ISO](https://linuxmint.com/download.php)」這篇提到的下載連結，下載「LinuxMint 官方提供最新的ISO檔案」。
 
-將「ISO檔案」放到「/opt/iso/linuxmint/22.3」這個路徑。
+將「ISO檔案」放到「`/opt/iso/linuxmint/27`」這個路徑。
 
 舉例：執行下面指令
 
 ``` sh
-wget -c https://mirrors.kernel.org/linuxmint/stable/22.3/linuxmint-22.3-cinnamon-64bit.iso
+wget -c https://mirrors.kernel.org/linuxmint/stable/27/linuxmint-27-cinnamon-64bit.iso
 ```
 
-就會下載一個檔案「linuxmint-22.3-cinnamon-64bit.iso」。
+就會下載一個檔案「`linuxmint-27-cinnamon-64bit.iso`」。
 
 
 ### 尋找 Device 代號
@@ -40,7 +40,7 @@ wget -c https://mirrors.kernel.org/linuxmint/stable/22.3/linuxmint-22.3-cinnamon
 lsblk
 ```
 
-> 假設找到的「目標USB隨身碟」是「/dev/sdc」。
+> 假設找到的「目標USB隨身碟」是「`/dev/sdc`」。
 
 
 ### 寫入隨身碟
@@ -49,13 +49,13 @@ lsblk
 接著執行下面指令，就會寫入「USB隨身碟」。
 
 ``` sh
-sudo dd if=./inuxmint-22.3-cinnamon-64bit.iso of=/dev/sdc bs=4M status=progress && sync
+sudo dd if=./inuxmint-27-cinnamon-64bit.iso of=/dev/sdc bs=4M status=progress && sync
 ```
 
 或是執行下面指令，就會寫入「USB隨身碟」。
 
 ``` sh
-sudo dd if=./inuxmint-22.3-cinnamon-64bit.iso of=/dev/sdc bs=4M status=progress conv=fsync oflag=direct
+sudo dd if=./inuxmint-27-cinnamon-64bit.iso of=/dev/sdc bs=4M status=progress conv=fsync oflag=direct
 ```
 
 接著重新開機，在「BIOS」選擇使用「該USB隨身碟」開機。
