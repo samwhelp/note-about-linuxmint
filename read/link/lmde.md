@@ -8,18 +8,9 @@ parent: 連結
 
 # LMDE
 
-* [LMDE](https://linuxmint.com/download_lmde.php)
-
-
-
-## Project
-
-| Project |
-| ------- |
-| [nemo](https://github.com/linuxmint/nemo) |
-| [xed](https://github.com/linuxmint/xed) |
-| [velocitty](https://github.com/xapp-project/velocitty) |
-| [unfold](https://github.com/xapp-project/unfold) |
+| Link |
+| ---- |
+| [LMDE](https://linuxmint.com/download_lmde.php) |
 
 
 
